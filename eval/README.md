@@ -22,7 +22,7 @@ A separate generation set (including unanswerable questions) comes later.
 2. **Never read or tune against held-out failures.** Run the held-out set at milestones only (baseline, end of a phase).
 3. **Do not edit questions or gold labels to flatter a result.** Fixing a label before scoring begins is fine. After scoring has begun, any change needs a logged reason and every earlier run must be re-scored with the new labels.
 4. **New questions go in a separate, clearly marked file** (not in this one).
-5. Q1 to Q8 in `QUESTION_LOG.md` are exploration notes, not part of this set.
+5. Q1 to Q8 in `private/QUESTION_LOG.md` are exploration notes, not part of this set.
 
 ## How the labels were made, and what they are not
 - Written by Claude from reading the text, then checked by `python scripts/verify_labels.py`: every evidence phrase must appear word for word in a gold section and sit fully inside at least one chunk. **They have not been independently checked by the project owner**, so a wrong or missing label is possible; any error found later must be handled under rule 3.

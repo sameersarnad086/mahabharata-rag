@@ -80,7 +80,8 @@ tests/                 unit tests (retrieval, generation evaluation, metrics, ch
 data_seed/             cleaned corpus text (committed, so a fresh checkout does not depend on the source site)
 EXPERIMENTS.md         experiment log: what changed, why, before and after, conclusion
 private/LEARNING.md    detailed lab notes: concepts, alternatives, results and gotchas per stage
-QUESTION_LOG.md        every question asked of the system, with retrieved chunks and verdicts
+private/QUESTION_LOG.md  every question asked of the system, with retrieved chunks and verdicts
+private/HANDOFF.md       status file for starting a new working session
 ```
 
 ## Run it
