@@ -2,6 +2,8 @@
 
 > **File locations (2026-11-05):** `LEARNING.md` and the project rules now live in `private/` (`private/LEARNING.md`, `private/CLAUDE.md`). The root `CLAUDE.md` is a one-line stub that imports `private/CLAUDE.md`. If a new session does not seem to follow the project rules (teach first, one variable at a time, update LEARNING.md and EXPERIMENTS.md), read `private/CLAUDE.md` yourself first.
 
+> **File locations (2026-12-29):** this file (`HANDOFF.md`) and `QUESTION_LOG.md` now also live in `private/`. `EXPERIMENTS.md`, `README.md`, `config.py` and the root `CLAUDE.md` stub stay at the repository root.
+
 Short status file so a fresh session (or a fresh chat) can continue without the old conversation.
 Update it at the end of every step. Detail lives elsewhere: `CLAUDE.md` (rules), `LEARNING.md` (study notes and decisions),
 `EXPERIMENTS.md` (experiment log), `QUESTION_LOG.md` (every question asked, with chunks and verdicts).
@@ -64,7 +66,7 @@ All tunables are in `config.py`.
 - Compare newer Gemini models (`gemini-3.5-flash-lite`, `gemini-3.5-flash`, `gemini-2.5-flash`) in Phase 3; prices unchecked.
 
 ## Starter message for a new chat
-"Read CLAUDE.md and HANDOFF.md, then LEARNING.md's decisions log. Check git status and the state of the open PR. Rebuild with scripts/rebuild_all.sh if the data folders are empty. Then continue with the next steps in HANDOFF.md."
+"Read CLAUDE.md and private/HANDOFF.md, then private/LEARNING.md's decisions log. Check git status and the state of the open PR. Rebuild with scripts/rebuild_all.sh if the data folders are empty. Then continue with the next steps in HANDOFF.md."
 
 ## Update 2026-10-16 (generation eval run)
 - Paid Gemini key works. Trial R01/R03 fine. **Provisional baseline** (working set, both modes) is in `EXPERIMENTS.md` and `eval/results/gen_baseline_working.json`; judge NOT yet calibrated.

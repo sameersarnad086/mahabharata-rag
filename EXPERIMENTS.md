@@ -24,7 +24,7 @@ _No scored experiments yet; the evaluation harness comes in Phase 2._
 - **Next:** write the Phase 2 evaluation set (answerable, alias, multi-hop and unanswerable questions), then sweep one variable at a time starting from this baseline.
 
 ## Phase 1 closed — 2026-10-13
-The configuration in "First end-to-end run" is the **Phase 1 baseline** and the reference for every later comparison. Informal results of 8 questions are in `QUESTION_LOG.md`; the retrospective in `LEARNING.md` lists what to measure first in Phase 2.
+The configuration in "First end-to-end run" is the **Phase 1 baseline** and the reference for every later comparison. Informal results of 8 questions are in `private/QUESTION_LOG.md`; the retrospective in `LEARNING.md` lists what to measure first in Phase 2.
 
 ## Retrieval baseline scores (Phase 1 pipeline, before any change) — 2026-10-14
 - **Configuration:** fixed-size chunks 1000/200 characters; `BAAI/bge-small-en-v1.5`, no query prefix; numpy cosine search; 36 labelled questions (`eval/retrieval_questions.csv`), 24 working + 12 held-out; 10 chunks retrieved, scored at k = 1, 3, 5, 10. Code at commit `02a9e84` plus the evaluation code added that day.

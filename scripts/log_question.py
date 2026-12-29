@@ -1,4 +1,4 @@
-"""Run a question through the full pipeline and append a detailed entry to QUESTION_LOG.md.
+"""Run a question through the full pipeline and append a detailed entry to private/QUESTION_LOG.md.
 
 Each entry records: the question, the model's answer, the 5 retrieved chunks (rank, score, chunk id,
 section, file, opening text, whether the answer cited it), and a verdict written by a person.
@@ -19,7 +19,7 @@ import config
 from src.rag.generation import generate_answer
 from src.rag.retrieval import Retriever
 
-LOG = config.ROOT / "QUESTION_LOG.md"
+LOG = config.ROOT / "private" / "QUESTION_LOG.md"
 HEADER = """# QUESTION_LOG.md
 
 Informal questions asked of the Phase 1 baseline, with the full result and a human verdict.
